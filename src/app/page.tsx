@@ -59,7 +59,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/branch-near-rake-cosmetics_23-2147787970.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/branch-near-rake-cosmetics_23-2147787970.jpg?_wi=1"
       showDimOverlay={true}
       showBlur={true}
       avatars={[
@@ -112,25 +112,25 @@ export default function LandingPage() {
           id: "1",
           name: "Hydrating Moisturizer",
           price: "$45",
-          imageSrc: "http://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669121.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669121.jpg?_wi=1",
         },
         {
           id: "2",
           name: "Vitamin C Serum",
           price: "$65",
-          imageSrc: "http://img.b2bpic.net/free-photo/serum-bottle-balanced-smooth-white-stones_9975-135599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/serum-bottle-balanced-smooth-white-stones_9975-135599.jpg?_wi=1",
         },
         {
           id: "3",
           name: "Revitalizing Face Oil",
           price: "$55",
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-jojoba-oil-composition_23-2149047764.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-jojoba-oil-composition_23-2149047764.jpg?_wi=1",
         },
         {
           id: "4",
           name: "Gentle Foam Cleanser",
           price: "$35",
-          imageSrc: "http://img.b2bpic.net/free-photo/cosmetic-product-flowers_23-2149270041.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cosmetic-product-flowers_23-2149270041.jpg?_wi=1",
         },
         {
           id: "5",
@@ -163,7 +163,7 @@ export default function LandingPage() {
           quote: "My skin has never felt this soft and healthy.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/side-view-woman-with-albinism-posing-studio_23-2150535717.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/branch-near-rake-cosmetics_23-2147787970.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/branch-near-rake-cosmetics_23-2147787970.jpg?_wi=2",
           imageAlt: "luxury skincare bottle minimalist photography",
         },
         {
@@ -174,7 +174,7 @@ export default function LandingPage() {
           quote: "Finally found products that don't cause breakouts.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-woman-beauty-portrait_23-2149400943.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669121.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669121.jpg?_wi=2",
           imageAlt: "facial moisturizer cream luxury jar",
         },
         {
@@ -185,7 +185,7 @@ export default function LandingPage() {
           quote: "The texture and fragrance are divine.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/side-view-man-with-white-flower_23-2149486776.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/serum-bottle-balanced-smooth-white-stones_9975-135599.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/serum-bottle-balanced-smooth-white-stones_9975-135599.jpg?_wi=2",
           imageAlt: "brightening vitamin c serum bottle",
         },
         {
@@ -196,7 +196,7 @@ export default function LandingPage() {
           quote: "Clear, glowing skin in just two weeks.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/woman-wearing-makeup-with-thick-eyebrows_52683-119004.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-jojoba-oil-composition_23-2149047764.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-jojoba-oil-composition_23-2149047764.jpg?_wi=2",
           imageAlt: "face oil dropper bottle luxury",
         },
         {
@@ -207,7 +207,7 @@ export default function LandingPage() {
           quote: "I cannot start my day without the moisturizer.",
           tag: "Verified",
           avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-natural-young-woman-portrait_23-2148994713.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/cosmetic-product-flowers_23-2149270041.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/cosmetic-product-flowers_23-2149270041.jpg?_wi=2",
           imageAlt: "face cleanser bottle minimalist design",
         },
       ]}
